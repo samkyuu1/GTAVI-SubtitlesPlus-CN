@@ -1,0 +1,82 @@
+SUBTITLES PLUS 1.0.0 - CREDITS
+
+
+MADE BY
+
+nemo
+    The idea, the direction, and trying it out in the game.
+
+Claude (Anthropic)
+    The code, the research into the game, and putting the texts together.
+
+
+BUILT ON THE WORK OF
+
+Kronik19 - radio-subs (GPL-3.0-or-later)
+https://github.com/Kronik19/radio-subs
+    Recognising radio clips by the packets the game decodes, the fingerprints
+    of every clip, the transcript that knows who is talking, and where the
+    game keeps the player's radio. Subtitles Plus's code is new; this is where its
+    idea and half of its data come from.
+
+liusihang - Veyra-LocalizationPlus, GameSub (GPL-3.0)
+https://github.com/liusihang/Veyra-LocalizationPlus
+    The checked English text of the radio and of 53 phone videos, and which
+    clip is what on which station (radio database
+    2026-12-07-snapmatic-mix-v1). In the street, the text of 79,595 clips of
+    the police and people who talk for longer, with times (npc database
+    2026-12-05-street-dogwalker-v5, and the police database). The text of all
+    1,066,521 calls on the police radio, and which lines officers only say over
+    it (police database).
+    Itself a fork of Veyra-NRVideo by Likely7 (GPL-3.0),
+    https://github.com/Likely7/Veyra-NRVideo
+
+jimokulou2-ops - gamesub-overlay (GPL-3.0)
+https://github.com/jimokulou2-ops/gamesub-overlay
+    Showed how that database is read, and keeps copies of it available.
+
+LeonidaPedia
+https://leonidapedia.wiki/downloads/
+    What the TV shows, films and other videos say, with times, titles and the
+    English translation of the Spanish ones ("TV, films and video"). What
+    everybody else in the street says, 431,217 clips ("Ambient lines").
+
+holdmysocks - SixNG (GPL-3.0)
+https://github.com/holdmysocks/SixNG
+    How the game packs its sounds. That's how the clips of the street, the
+    police radio and the short DJ lines could be found and recognised.
+
+letilav0 - VISE (MIT)
+https://github.com/letilav0/VISE
+0x000NULL - ViceHook (MIT)
+https://vicehook.com
+    The door to the game's own subtitle box, and the notes on how it works.
+    VISE's menu, which has room for pages like Subtitles Plus's, and the sample
+    that shows how to add one.
+
+ZackBeal - Radio 305 (GPL-3.0)
+https://github.com/ZackBeal/radio305-ps5
+    Notes on the game's radio manager, which radio-subs built on.
+
+michaelpopi1 - GTA-VI-Rich-Presence (MIT)
+https://github.com/michaelpopi1/GTA-VI-Rich-Presence
+    The game's internal names of the radio stations.
+
+The people who write gta.wiki and gta.guide
+https://gta.wiki/w/Radio_Stations_in_GTA_VI
+https://gta.guide/gta-6/guides/gta-6-radio-hosts
+    Who hosts what.
+
+The Vodka and Larp teams
+    The port that this mod runs on, and its mod loader.
+
+Microsoft - windows-sys (MIT or Apache-2.0)
+https://github.com/microsoft/windows-rs
+    Compiled in, for talking to Windows.
+
+
+The words belong to Rockstar Games and its writers and performers. This is a
+fan-made transcript for people who want to read along. The package has no
+files from the game in it.
+
+Before its first release this mod was called Overheard.
